@@ -1,0 +1,19 @@
+{
+  "name": "ai-chatbot",
+  "version": "1.0.0",
+  "description": "Chatbot sederhana dengan Node.js, Express, dan OpenAI API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.28.0",
+    "@google/generative-ai": "^0.24.1",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.8",
+    "express": "^4.18.2",
+    "openai": "^4.104.0"
+  },
+  "type": "module"
+}
